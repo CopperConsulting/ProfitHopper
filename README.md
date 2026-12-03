@@ -1,1 +1,67 @@
 # ProfitHopper
+
+Saved crypto-income research for Copper Consulting Agency — money right now AND perpetual side income, outside the normal job/business.
+
+## Scope
+
+- Any possible income, not just keeper or mining.
+- One-offs AND perpetual — a $50 one-time payout counts, a $20/day stream counts. Add it all together.
+- $0 AND capital-required — capital keepers / GMX-style roles are for later, but list them.
+- No-KYC, low-barrier preferred. Node / computer / blockchain-interaction preferred.
+- Full scope across every chain, organized by chain. If a chain has no opportunity, say so explicitly.
+- Chains named: Bitcoin, Litecoin, Dogecoin, Monero, Ethereum, Optimism, Arbitrum, Binance Chain, Gnosis, Avalanche, Solana, Polygon, Cosmos, Tron, Stellar, Cardano, Litecoin.
+
+Income types covered: keepers, mining, staking, lending, liquidity, airdrops, forks / holder drops, faucets, tasks, bounties, nodes, DePIN, running services, selling compute / bandwidth / storage, creator / content, referrals, and anything else that pays in crypto.
+
+## Honest verdicts (Dec 2, 2026)
+
+- No home node / automation option reaches $20-$30/day net. Home ceiling is about $0.30-$2.40/day net.
+- Best home option: bandwidth stack on a Raspberry Pi, +$0.31 to +$0.81/day net (estimate).
+- Bitcoin / Litecoin / Dogecoin mining needs an ASIC + cheap power; at US home rates it loses money. Monero CPU is about $5-$15/month after electricity.
+- A full node pays $0 on Bitcoin, Litecoin, Dogecoin, and Monero.
+- Chainlink / Gelato keeper nodes pay nothing — you pay gas + premium. Gelato Web3 Functions shut down Mar 31, 2026. Only PowerPool and Keep3r remain as permissionless keeper networks, with no published $/month figure.
+- GMX V2 keepers are permissioned — you cannot self-join.
+- The realistic keeper path is direct liquidations (Morpho, Compound V3, Euler V2, etc.). That is the already-built flash loan bot — not live, needs a funded hot wallet + fork-test re-run, profit unproven.
+- RWAs are mostly capital + KYC + accredited-only. BUIDL is $5,000,000 minimum. The only retail US option found is Franklin BENJI, $20 minimum after KYC, ~3.5% APY.
+- No verified no-KYC $50 one-off was found. No $0 path in RWA was found.
+
+## What's in this repo
+
+### `profit-hopper.zip` (294 KB, 71 files — updated Dec 2, 2026, commit 433ca4d)
+
+- `crypto-income-full-scope-saved.md` — the saved scope note above.
+- Six deep-research reports, each with `report.md` plus source notes, under `research_notes/`:
+
+1. **Obscure crypto ways missed check** — `obscure-crypto-ways-missed-check-20261203-0009/` — Brave Rewards, Mysterium, x402 pay-per-call, Golem, Theta, Acurast, Monero CPU, SoFi one-off, and other $0 / low-barrier methods missed in the first pass.
+2. **Other keepers you can run** — `other-keepers-you-can-run-20261203-0015/` — 34 keeper / executor roles, chain-by-chain map, GMX / perps, BTC / LTC / DOGE / XMR mining math at 18c/kWh, with BTC and DOGE price data in `data/`.
+3. **Automatable tasks & profitable nodes** — `automatable-tasks-profitable-nodes-20261202-2355/` — Pi / laptop / ESP32 / VPS, full electricity costs, ranked net list, legit vs bannable automation.
+4. **2026 blogs & forums / Reddit** — `2026-blogs-forums-crypto-money-20261203-0027/` — Reddit-first 2026 sweep, 27 methods, ambassador / DAO work, bounties, RWA gap-fill, prediction-market and restaking reality checks.
+5. **Crypto infrastructure income** — `crypto-infrastructure-income-20261203-0029/` — RPC, validators / restaking, The Graph, relayers / sequencers / keepers / MEV, RWA, and 18 gap-fill categories.
+6. **Tokenized platforms & gaming** — `tokenized-platforms-gaming-20261203-0034/` — launching a game token, P2E collapse, cross-game NFTs, ERC-6551, bonding curves, and SEC / KYC structuring (information only, not legal advice).
+
+## Pages built Dec 2, 2026
+
+- Crypto Money Hub — trial only, perpetual income engine
+- Obscure Crypto Ways — 19 perpetual methods, one-offs, dead list, Keepers section
+- Automatable Nodes and Infrastructure — Pi / laptop / ESP32 / VPS
+- Automatable Tasks & Profitable Nodes
+- Airdrop Checker — 129 entries, 2019 onward, forks / holder drops
+- Legitimate Airdrops — claim-now drops, free farms
+- 20 Most Recent Chains
+- Keepers You Can Run
+- 2026 Blogs & Forums Crypto Money
+- Crypto Infrastructure Income
+- Tokenized Gaming and Platforms
+
+## Gaps still open (Dec 2, 2026)
+
+- Sui, Aptos, Near, Ton and about 15 long-tail chains were flagged as not yet researched — "broad, not complete."
+- GMX liquidation fee is unresolved ($5 vs $100 conflict). Jupiter keeper role, Gains NFT bot cost, Synthetix v3, and CoW bond outcome were not verified.
+- No off-ramp / tax plan for "no-KYC" income was verified — converting to fiat via an exchange almost always triggers KYC.
+- Nothing in this research has actually been started yet — no Pi stack installed, no laptop watts measured, no actual power rate recorded.
+
+## How to use this
+
+1. Unzip `profit-hopper.zip`.
+2. Start with `crypto-income-full-scope-saved.md`, then the `report.md` in the research folder for the angle you want.
+3. Re-zip and re-push when new research lands — the zip is a snapshot, not live data.
