@@ -25,6 +25,10 @@ Income types covered: keepers, mining, staking, lending, liquidity, airdrops, fo
 - RWAs are mostly capital + KYC + accredited-only. BUIDL is $5,000,000 minimum. The only retail US option found is Franklin BENJI, $20 minimum after KYC, ~3.5% APY.
 - No verified no-KYC $50 one-off was found. No $0 path in RWA was found.
 
+## Primary document — where to start
+
+**`means-of-profit.md`** — every normal and obscure means of profit in this repo, filed and prioritized by cost of entry ($0 → low → capital-required), with verified figures, dead ends, and a recommended priority order. Start here.
+
 ## What's in this repo
 
 ### `profit-hopper.zip` (~300 KB, 71 files — updated Dec 2, 2026, latest commit on `main`)

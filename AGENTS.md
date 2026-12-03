@@ -3,9 +3,11 @@
 This repo is a crypto-income research vault (not an application). It holds the ProfitHopper saved scope note, six deep-research reports under `research_notes/`, and a zipped snapshot (`profit-hopper.zip`). There is no source code, CI, tests, or package manifest to build or run.
 
 ## What is here
+- `means-of-profit.md` — **primary document.** Every normal and obscure means of profit, filed and prioritized by cost of entry ($0 → low → capital-required), with verified figures, dead ends, and a recommended priority order. Start here.
+- `research_notes/COST-OF-ENTRY-INDEX.md` — maps each research angle to its cost-of-entry tier; reading order for a $0 starter.
 - `crypto-income-full-scope-saved.md` — saved scope + honest verdicts (Dec 2, 2026).
 - `profit-hopper.zip` — byte-identical snapshot of `research_notes/`; diff-clean against the on-disk tree.
-- `research_notes/<angle>/` — six deep-research angles, each with `AGENTS.md` (mission), `notes/` (per-source raw notes), `report.md` (deliverable). Some also have `data/`.
+- `research_notes/<angle>/` — seven deep-research angles, each with `AGENTS.md` (mission), `notes/` (per-source raw notes), `report.md` (deliverable). Some also have `data/`.
 - `README.md` — index, verdicts, gaps, "how to use".
 
 ## What is NOT here
