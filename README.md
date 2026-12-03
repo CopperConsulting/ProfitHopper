@@ -38,6 +38,7 @@ Income types covered: keepers, mining, staking, lending, liquidity, airdrops, fo
 4. **2026 blogs & forums / Reddit** — `2026-blogs-forums-crypto-money-20261203-0027/` — Reddit-first 2026 sweep, 27 methods, ambassador / DAO work, bounties, RWA gap-fill, prediction-market and restaking reality checks.
 5. **Crypto infrastructure income** — `crypto-infrastructure-income-20261203-0029/` — RPC, validators / restaking, The Graph, relayers / sequencers / keepers / MEV, RWA, and 18 gap-fill categories.
 6. **Tokenized platforms & gaming** — `tokenized-platforms-gaming-20261203-0034/` — launching a game token, P2E collapse, cross-game NFTs, ERC-6551, bonding curves, and SEC / KYC structuring (information only, not legal advice).
+7. **AI & automation perpetual income** — `ai-automation-perpetual-income-20261203/` — verified positive-income paths: AI automation agency (setup + monthly retainer), Apify Store Actors (pay-per-event, 80/20 split), solo AI-delivered service, DePIN bandwidth stack, liquid/restaking yields; plus an explicit "what to avoid" list (autonomous agent bots made $0–$200, no verified case).
 
 ## Pages planned (not yet in this repo)
 
@@ -54,6 +55,20 @@ The following frontend pages were scoped but are NOT built in this repository �
 - 2026 Blogs & Forums Crypto Money
 - Crypto Infrastructure Income
 - Tokenized Gaming and Platforms
+
+## Positive perpetual income (verified, Dec 2026)
+
+**Primary recommendation for this profile ($0 start, developer, no GPU, no-KYC preference):** sell an AI-automation outcome to local businesses on a setup + monthly retainer.
+
+- **AI automation agency** (missed-call text-back / lead follow-up): setup $1,500–$5,000 + retainer $500–$1,500/mo per small client (verified agency pricing, Oct 2026). $0 to start, no GPU, no-KYC to build/demo. Recurring while clients pay. Not passive — needs sales + monthly monitoring.
+- **Apify Store Actors** (pay-per-event): build once, earn when users run you; creator keeps 80% minus platform costs. Top creators $1,000–$10,000+/mo MRR (verified). **Flagged: KYC required to receive payouts.**
+- **Solo AI-delivered service:** use agents to deliver content/research/bookkeeping faster; clients pay for the result. Fastest to revenue.
+- **DePIN bandwidth stack** (Grass + Nodepay + etc. on an always-on Pi/mini PC): net ~+$0.31–$0.81/day on one home IP (repo-verified estimate); Grass $10–$35/mo per residential IP. $0 to start, stacks on hardware already on. Not a salary; pay is uneven.
+- **Crypto staking / restaking:** real yields ETH ~+1.7%, SOL ~+1.6%, ATOM ~+7%, TON ~+12% (reward minus supply). **Requires capital** — not a $0 path.
+
+**Verified dead ends:** autonomous "agent fleet" income bots ($0–$200 in tests, no verified earning fleet); BTC/LTC/DOGE mining at US home rates (loses money); full nodes on BTC/LTC/DOGE/XMR ($0); Chainlink/Gelato keepers (you pay gas; Gelato Web3 Functions shut Mar 31, 2026); GMX V2 keepers (permissioned); RWA (capital + KYC + accredited).
+
+**Caveat:** no off-ramp / tax plan for no-KYC income was verified — converting to fiat via an exchange almost always triggers KYC.
 
 ## Gaps still open (Dec 2, 2026)
 
