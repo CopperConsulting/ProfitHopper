@@ -48,6 +48,19 @@ All figures are labeled **confirmed** (published/source with date) or **estimate
 **No-KYC:** Protocol-level generally no-KYC; cashing to fiat via exchange triggers KYC.
 **First step:** Install Grass + Nodepay on an always-on Pi or mini PC with a residential IP. Do not buy gear expecting quick payback.
 
+#### 4. Apify Store Actors — build once, earn when users run you (NORMAL, detailed guide in source-apify-store.md)
+**What:** Build a web-scraping/automation Actor (JavaScript, TypeScript, Python, or Docker), publish it on Apify Store, and earn every time a user runs it. You set pricing (pay-per-result, pay-per-event, pay-per-usage, rental); Apify bills users and pays you monthly.
+**Perpetual:** Yes — recurring revenue while Actors run and users pay. **Not passive:** it's a product business with maintenance, support, and monitoring (~2 hrs/week). Target-site redesigns break Actors.
+**Confirmed earnings:** Top independent creators $10,000+/mo MRR; many creators $1,000+/mo (help.apify.com, Oct 22 2025). Over 300 community Actors >$1,000/mo; ~$2M net paid to a few hundred creators in one month (unite.ai, Nov 18 2026).
+**Revenue split:** You keep 80% of event revenue; Apify keeps 20%; minus platform usage costs. Profit = (0.8 × revenue) − platform costs.
+**Pricing models:** Pay per event (75.9% of Store Actors), Pay per usage, Rental (being retired), Free.
+**Example math:** $5.00 per 1,000 results × 50,000 results/mo = $250 billed → Apify 20% ($50) → platform usage ($50) → you keep $150 (reinventing.ai, 2026).
+**Cost to start:** $0 — build on your own laptop/old hardware. No GPU. Free Apify plan includes $5 Store credit, 5 concurrent runs, 16 GB RAM.
+**No-KYC:** **NO** — KYC (government ID, proof of address, tax docs) is required to receive payouts (Apify Store Publishing Terms, Sep 15 2026). This conflicts with the no-KYC preference.
+**Payouts:** Monthly. Invoices on the 11th; payments released 21st–25th. Minimum $20 (PayPal/Wise) or $100 (other methods). Below threshold rolls over; 12 months below = forfeited.
+**First step:** Pick one vertical with public data you can scrape legally. Build one Actor using a template (Cheerio crawler, Playwright, etc.). Define input/output schemas. Run locally, `apify push` to deploy. Accept Store Publishing Terms and publish. Complete KYC on day one (don't wait for your first invoice). Price per result/event, not per compute unit. Reserve ~2 hrs/week for maintenance and support.
+See `research_notes/ai-automation-perpetual-income-20261203/notes/source-apify-store.md` for the full step-by-step guide.
+
 ### Obscure
 
 #### 4. x402 pay-per-call / agent economy

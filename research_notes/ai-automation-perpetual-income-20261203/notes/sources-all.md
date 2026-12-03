@@ -106,3 +106,13 @@ URL: https://upshift.finance/blog/best-crypto-staking-platforms — Nov 5, 2026.
 URL: https://denntech.io/blog/crypto-passive-income-2026 — 2026.
 - EtherFi weETH: ETH staking yield + EigenLayer restaking yield, 4–8% APY.
 - Risk: Ethereum staking + EigenLayer AVS slashing + EtherFi smart contract risk.
+
+## Source 17: Apify Store monetization (help.apify.com, docs.apify.com)
+URL: https://help.apify.com/en/articles/8684010-make-money-publishing-your-actors-on-apify-store — Oct 22, 2025.
+- Publish Actors, earn when users run them. Pay per result / per event / per usage / rental.
+- Creator gets 80%; Apify keeps 20%; minus platform usage costs.
+- Top independent creators: $10,000+/mo MRR; many $1,000+/mo.
+- Payout monthly; min $20 PayPal / $100 other.
+- KYC required to become Verified Creator and receive payouts.
+- Full detail: `research_notes/ai-automation-perpetual-income-20261203/notes/source-apify-store.md` (pricing models, payout schedule, Store landscape, step-by-step guide, maintenance reality).
+
