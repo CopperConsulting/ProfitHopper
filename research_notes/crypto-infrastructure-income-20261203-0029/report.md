@@ -1,6 +1,6 @@
 # Crypto Infrastructure as Income in 2026 — Research Report
 
-**Scope note (read first).** Original mission: crypto infrastructure for yourself vs for others as a paid service, US individual, $0 to start, phone + Raspberry Pis / old laptops / ESP32s / cheap servers, **no GPU**, programmer (Python, Solidity/Foundry, TypeScript, Go, n8n), no-KYC preference. A later steer asked to expand to *any* non-crypto infrastructure; Derek then clarified he meant **infrastructure IN crypto that we may have missed — not the general non-crypto list**, naming RWA as an example. This report therefore leads with crypto infra, adds a dedicated RWA section (§9) and a systematic gap-fill (§10) that enumerates categories **he did not name**. The earlier non-crypto sweep (DePIN storage/compute/bandwidth/sensors, VPS/hosting reselling, public-goods infra, data APIs) is kept only as a short appendix (§11) so nothing is silently dropped — it was superseded as the focus, not refuted.
+**Scope note (read first).** Original mission: crypto infrastructure for yourself vs for others as a paid service, US individual, $0 to start, phone + Raspberry Pis / old laptops / ESP32s / cheap servers, **no GPU**, programmer (Python, Solidity/Foundry, TypeScript, Go, n8n), no-KYC preference. A later steer asked to expand to *any* non-crypto infrastructure; the owner then clarified he meant **infrastructure IN crypto that we may have missed — not the general non-crypto list**, naming RWA as an example. This report therefore leads with crypto infra, adds a dedicated RWA section (§9) and a systematic gap-fill (§10) that enumerates categories **he did not name**. The earlier non-crypto sweep (DePIN storage/compute/bandwidth/sensors, VPS/hosting reselling, public-goods infra, data APIs) is kept only as a short appendix (§11) so nothing is silently dropped — it was superseded as the focus, not refuted.
 
 **How to read $/month figures.** `Published` = a source states it. `Worked estimate` = arithmetic from a published price/rate, labelled as such. `Secondary / flag` = a blog/vendor/guide claim, not a primary source. No figure in this report is invented. Prices are as of the source date shown; token prices move daily.
 
@@ -106,7 +106,7 @@ Sources: BogusAPI https://www.bogusapy.com/2026/11/running-validator-67500-locke
 
 ---
 
-## 9. RWA — Real World Assets (dedicated section, Derek's example)
+## 9. RWA — Real World Assets (dedicated section, the owner's example)
 
 **Is it even a possibility for this profile? Mostly no as *infrastructure*, and only with capital + KYC as a *holder*.**
 
@@ -139,7 +139,7 @@ Sources: https://globaltokenize.com/blackrock-buidl-vs-ondo-vs-superstate/ (Mar 
 
 ---
 
-## 10. Completeness check — unknown-unknowns Derek did NOT spot
+## 10. Completeness check — unknown-unknowns the owner did NOT spot
 
 Method: Messari *Crypto Theses 2026* seven sectors (https://onekey.so/blog/ecosystem/messari-2026-research-trends-across-seven-crypto-sectors/ — Cryptomoney, TradFi, Chains, DeFi, AI, DePIN, Consumer Apps); CoinGecko *Top Narratives 2026* (https://coingecko.com/learn/crypto-narratives — Stablecoins/Stablechains, RWA, AI x Crypto, AI x DePIN, Quantum, Prediction Markets, Perp DEXs, Privacy/ZK, ETFs/DATcos, Collectible Cards); CoinGecko category taxonomy via https://coinclass.com/category / https://blockdeck.app/categories (Infrastructure $19.6B, Privacy Infrastructure $13.5B, Cross-chain Communication $8.22B, Oracle $7.61B, DePIN $7.35B, L2 $7.31B, Tokenized Treasuries $8.02B, Bittensor Subnets $783M, x402 Ecosystem $7.50B, Chain Abstraction $11.21B, etc., Dec 2 2026 snapshot). Each category below was checked against earlier work; **if it is not viable for this profile, that is stated, not omitted**.
 
@@ -170,7 +170,7 @@ Method: Messari *Crypto Theses 2026* seven sectors (https://onekey.so/blog/ecosy
 
 ## 11. Appendix — earlier non-crypto expansion (superseded as focus, kept for completeness)
 
-Derek clarified this was **not** the direction; the table below is a compressed record of the sweep done 2026-12-03, not a recommendation. Full detail is in the summary/context, not in a separate note file.
+The owner clarified this was **not** the direction; the table below is a compressed record of the sweep done 2026-12-03, not a recommendation. Full detail is in the summary/context, not in a separate note file.
 
 | Angle | 2026 earnings if published | Cost / $0 vs capital | Fits US, no GPU? |
 |---|---|---|---|

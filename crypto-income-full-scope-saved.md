@@ -1,6 +1,6 @@
 # Crypto Income — Full Scope (Saved, Dec 2, 2026)
 
-Derek asked for this to be kept as saved — a durable reference, not just chat.
+The owner asked for this to be kept as saved — a durable reference, not just chat.
 
 ## Scope
 - Money right now AND perpetual side income, outside normal job/business.
@@ -30,4 +30,4 @@ Keepers, mining, staking, lending, liquidity, airdrops, forks / holder drops, fa
 - No home node / automation option reaches $20-$30/day net. Home ceiling ~$0.30-$2.40/day net.
 - Bitcoin / Litecoin / Dogecoin mining needs ASIC + cheap power; at US home rates it loses money. Monero CPU ~$5-$15/month after electricity.
 - Chainlink / Gelato keeper nodes pay you nothing — you pay gas + premium. Gelato Web3 Functions shut down Mar 31, 2026.
-- Liquidation keeper work is Derek's already-built flash loan bot (~/workspace/flashbot/) — not live, needs funded hot wallet + fork-test re-run, profit unproven.
+- Liquidation keeper work is the owner's already-built flash loan bot (~/workspace/flashbot/) — not live, needs funded hot wallet + fork-test re-run, profit unproven.

@@ -12,7 +12,7 @@
   - Spark comparison (index): https://www.spark.money/tools/stablecoin-treasury-bill-token-comparison — tokenized Treasuries ~$17B by mid-2026, 70+ products; USDY ~4.65% APY, OUSG ~4.0%, TBILL ~4.0–5.2%, BENJI ~3.5%, BUIDL ~4.0%.
   - EarnifyHub RWA DeFi guide, 2026-04-20 (index): https://earnifyhub.com/crypto-web3/real-world-asset-rwa-defi-yield-2026 — RWA TVL $2B early 2024 → $18B+ Apr 2026; private credit (Maple, Goldfinch) 8–12%, asset-backed lending (Centrifuge) 6–10%, commodities/real estate (PAX Gold, RealT, Lofty).
   - Pedex guide (index): https://pedex.org/blog/passive-income-tokenized-assets-complete-guide-2026 — claims treasuries 4.5–5.2% APY min $1,000; real estate 6–10% min $100; private credit 8–12% min $10,000; RWA lending 7–15% min $500. Minimums conflict with issuer docs above (e.g. BUIDL $5M) — treat pedex minimums as unreliable.
-  - **Verdict: Derek's flag confirmed — most RWA is capital + KYC + accredited-only. $0-start US person: effectively NO, except BENJI ($20 min, KYC, ~3.5% — i.e. $0.70/yr per $20) and Lofty (below). No first-hand Reddit earner found.**
+  - **Verdict: the owner's flag confirmed — most RWA is capital + KYC + accredited-only. $0-start US person: effectively NO, except BENJI ($20 min, KYC, ~3.5% — i.e. $0.70/yr per $20) and Lofty (below). No first-hand Reddit earner found.**
 
 ## Tokenized real estate — RealT collapsed in 2026
 

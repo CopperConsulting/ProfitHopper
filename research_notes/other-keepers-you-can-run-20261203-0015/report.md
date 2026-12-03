@@ -1,8 +1,8 @@
 # Other keepers you can run — beyond Chainlink Automation, Gelato, Keep3r, and an Aave V3 flash-loan arb + liquidation bot
 
-**As of: 2 Dec 2026. For a single US-based individual (Derek). Scope, as expanded by Derek: EVERY keeper-like / executor / operator role on any protocol, any chain, $0 or capital-required — AND, in the final expansion, EVERY income type (keepers, mining, staking, lending, liquidity, airdrops, forks, faucets, tasks, bounties, nodes, DePIN, running services, selling compute/bandwidth/storage, creator/content, referrals, anything that pays in crypto), organised by chain, with $0 and capital-required separated.**
+**As of: 2 Dec 2026. For a single US-based individual (the owner). Scope, as expanded by the owner: EVERY keeper-like / executor / operator role on any protocol, any chain, $0 or capital-required — AND, in the final expansion, EVERY income type (keepers, mining, staking, lending, liquidity, airdrops, forks, faucets, tasks, bounties, nodes, DePIN, running services, selling compute/bandwidth/storage, creator/content, referrals, anything that pays in crypto), organised by chain, with $0 and capital-required separated.**
 
-**How to read this report:** §1–§3 are the original keeper scope (verified 2 Dec 2026). §4 is GMX/perps/capital-required keepers. §5 is the chain-by-chain keeper map. §6–§9 are the dedicated Bitcoin / Litecoin / Dogecoin / Monero sections Derek asked for, with the 18¢/kWh verdict for each. §10 is the any-income matrix for every chain. **Published parameters are distinct from estimates** — every estimate is labelled. No $/month keeper salary is published anywhere found.
+**How to read this report:** §1–§3 are the original keeper scope (verified 2 Dec 2026). §4 is GMX/perps/capital-required keepers. §5 is the chain-by-chain keeper map. §6–§9 are the dedicated Bitcoin / Litecoin / Dogecoin / Monero sections the owner asked for, with the 18¢/kWh verdict for each. §10 is the any-income matrix for every chain. **Published parameters are distinct from estimates** — every estimate is labelled. No $/month keeper salary is published anywhere found.
 
 ## Summary — answer first
 
@@ -237,7 +237,7 @@ Full record: notes/source-07-any-income.md. Rates are snapshots, not guarantees;
 **No 2026 fork paying BTC/LTC/DOGE/XMR holders was found.** Do not budget fork income.
 
 ### 10.4 US tax (general, not advice)
-Secondary guides state mining / staking / routing rewards and airdrops are taxable as income on receipt in the US. **Not verified against an IRS primary source in this research** — Derek should confirm with a tax professional. US eligibility notes: Granite (Stacks) is **not available in the US**; Coinbase Borrow is US ex-NY; Kraken ended XMR for EU customers end-2024 (US XMR access is exchange-dependent and shrinking).
+Secondary guides state mining / staking / routing rewards and airdrops are taxable as income on receipt in the US. **Not verified against an IRS primary source in this research** — the owner should confirm with a tax professional. US eligibility notes: Granite (Stacks) is **not available in the US**; Coinbase Borrow is US ex-NY; Kraken ended XMR for EU customers end-2024 (US XMR access is exchange-dependent and shrinking).
 
 ---
 

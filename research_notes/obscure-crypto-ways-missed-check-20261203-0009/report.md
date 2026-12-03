@@ -4,14 +4,14 @@
 
 **Answer: Yes — new methods were found beyond the already-covered list, but none is a large, reliable income. The honest total is small, mostly a few dollars a month per method, plus a handful of small one-offs.**
 
-Weighted for Derek's follow-up (no-KYC, low-barrier, node / computer / blockchain-interaction, money right now AND perpetual), the best fits are:
+Weighted for the owner's follow-up (no-KYC, low-barrier, node / computer / blockchain-interaction, money right now AND perpetual), the best fits are:
 
 1. **Brave Rewards (BAT) via Solana self-custody — no-KYC path, perpetual, $0.** Verified live Dec 3, 2026. ~$0.35–$1.50/mo casual, up to ~$2–$4.50/mo multi-device (secondary estimates, not Brave-published). Needs a little SOL for fees — that is the one catch to the "$0" claim.
 2. **Mysterium MystNodes (MYST) — no-KYC, perpetual, $0 software, runs on Raspberry Pi / old laptop.** $0–$10/mo/device in the best-documented estimate; per-GB rates in secondary sources conflict ($0.05–$0.20 vs $0.10–$0.50). US nodes must use whitelisted-traffic mode; exit-node legal/ISP risk is real.
 3. **x402 self-hosted pay-per-call API — no-KYC, perpetual in principle, $0.** Sell a data/API endpoint for USDC on Base. Real rails, but the Nov 2026 audit found the whole agent-labour sector had settled only ~$250 ever; dealwork had 19 bidding jobs, 0 funded. Realistic earnings for a new human: ~$0 until you have a service agents actually buy.
 4. **Golem Provider (GLM) — no-KYC, perpetual, CPU-only, $0.** Old x86-64 Linux laptop/server + Docker + KVM; Pi/ARM not supported. No published earnings rate; demand is scarce.
 5. **Monero CPU mining via XMRig + P2Pool — no-KYC, perpetual, $0.** 1 kH/s older laptop = 0.000062 XMR/day (Nov 16, 2026 calc). At US electricity prices this is normally net-negative; only worth it if electricity is effectively free.
-6. **One-offs, separate from perpetual (see §2):** Crypto.com $25 CRO (KYC, unverified/conflicting), SoFi Crypto claw up to $1,000 / most get $2 (expires **today, Dec 2, 2026, 11:59pm ET**), Coinbase $5 BTC (KYC, promo-code availability unconfirmed). All three are KYC/ID — the opposite of Derek's no-KYC preference — and together are at most ~$30–$35 in the realistic case, not $50+.
+6. **One-offs, separate from perpetual (see §2):** Crypto.com $25 CRO (KYC, unverified/conflicting), SoFi Crypto claw up to $1,000 / most get $2 (expires **today, Dec 2, 2026, 11:59pm ET**), Coinbase $5 BTC (KYC, promo-code availability unconfirmed). All three are KYC/ID — the opposite of the owner's no-KYC preference — and together are at most ~$30–$35 in the realistic case, not $50+.
 
 **No $20/day perpetual stream was found.** Nothing in this check credibly pays $20/day ongoing from $0, phone + old hardware, no GPU, no trading, no staking capital. Claims of $70–$1,456/mo (DeVpn) and $12–$65/mo (Sentinel, Theta, Mysterium in some secondary roundups) are vendor marketing or unverified roundups, not published rates — flagged as such below.
 
@@ -89,12 +89,12 @@ x402 / agent economy (RelayPlane, dev.to Nov 2026 audit, Agentswarm Nov 9, 2026,
 
 ## Could not verify / open questions
 
-- **No $20/day perpetual stream found** from $0, no GPU, no trading, no staking capital. If Derek's target is $20/day, that is not in this check — the realistic perpetual total across all §1 methods combined is low single-digit dollars per day at best, and most of it is estimates, not published rates.
+- **No $20/day perpetual stream found** from $0, no GPU, no trading, no staking capital. If the owner's target is $20/day, that is not in this check — the realistic perpetual total across all §1 methods combined is low single-digit dollars per day at best, and most of it is estimates, not published rates.
 - **Earnings rates are mostly estimates, not published rates.** Only Monero (0.00062 XMR/day at 10 kH/s, Nov 16, 2026), Silencio's raffle pool, UpRock's 250 UPT minimum, and Brave's revenue-share principle are sourced to a calculator/official page. DeVpn, Sentinel, Theta, Mysterium and UpRock $/mo figures in secondary roundups conflict with each other and with token prices — treat them as unreliable.
-- **Brave Solana self-custody:** verified that the option exists and needs "some SOL" for fees; the exact SOL amount (ATA rent ~0.002+ SOL in one secondary source) was not verified on Brave's own page. That SOL must come from somewhere — if Derek has $0 in crypto, this is a small bootstrap problem.
+- **Brave Solana self-custody:** verified that the option exists and needs "some SOL" for fees; the exact SOL amount (ATA rent ~0.002+ SOL in one secondary source) was not verified on Brave's own page. That SOL must come from somewhere — if the owner has $0 in crypto, this is a small bootstrap problem.
 - **Crypto.com $25 and Coinbase $5 one-offs:** conflicting/unconfirmed as detailed in §2. SoFi claw expires today (Dec 2, 2026) — by the time this is read it may already be closed.
 - **KYC flags** are "as documented in sources checked" — platforms can change KYC at withdrawal, and large withdrawals / fiat off-ramps routinely trigger ID even on "no-KYC" platforms. No method was verified by actually signing up (research boundary: no accounts, no personal data).
-- **US state exclusions** were not verified method-by-method beyond the notes above (e.g. Coinbase $5 not Hawaii; COIN redemption via Coinbase; SoFi US-wide per source). Check the official terms for Derek's state before starting.
+- **US state exclusions** were not verified method-by-method beyond the notes above (e.g. Coinbase $5 not Hawaii; COIN redemption via Coinbase; SoFi US-wide per source). Check the official terms for the owner's state before starting.
 - **Tax / ISP / legal risk:** dVPN exit nodes (Mysterium/Sentinel/DeVpn), bandwidth sharing, and crypto income generally carry ISP-ToS, liability-for-traffic, and US tax-reporting exposure. This check flags the exit-node risk for Mysterium; it does not give legal/tax advice.
 
 ## Sources

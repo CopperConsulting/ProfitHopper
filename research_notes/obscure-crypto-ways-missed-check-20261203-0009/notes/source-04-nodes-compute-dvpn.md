@@ -1,4 +1,4 @@
-# No-KYC node / computer methods — notes (Derek focus)
+# No-KYC node / computer methods — notes (the owner focus)
 Read: 2026-12-02
 - Mysterium MystNodes (MYST, Polygon): free software, Windows/macOS/Linux/Android/Docker/Raspberry Pi. Earn MYST per GB routed. Secondary rates conflict: $0.05-0.20/GB residential US/EU (FinansTry), $0.10-0.50/GB (Proxy302), CashPilot: $0-10/mo/device, auto-settle at 5 MYST, ~21% fees (20% Hermes + tx). No KYC documented (bestcloudmining, as of 2026-09-24). No minimum stated in that review; other source says weekly auto payout. US nodes: Mysterium guidance — accept whitelisted traffic only by default; accept-all not recommended in US/UK/CA etc. Exit-node legal risk: operator liable for traffic, ISP ToS. KYC: NO (node side). Perpetual: yes, demand-gated.
   URLs: https://www.bestcloudmining.net/providers/mysterium/ ; https://github.com/geiserx/cashpilot/blob/HEAD/docs/guides/mysterium.md ; https://www.mysterium.network/post/join-mysterium-s-p2p-bandwidth-marketplace-with-dappnode

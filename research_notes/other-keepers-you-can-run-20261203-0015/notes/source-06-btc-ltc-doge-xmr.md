@@ -1,7 +1,7 @@
 # Source 06 — Bitcoin, Litecoin, Dogecoin, Monero: every income route (2 Dec 2026)
 
 Read / searched 2–3 Dec 2026 (US CST). Prices anchored 2 Dec 2026 unless dated otherwise.
-Electricity assumption for all verdicts: US ~$0.18/kWh (Derek's figure).
+Electricity assumption for all verdicts: US ~$0.18/kWh (the owner's figure).
 
 ## Prices 2 Dec 2026
 - BTC: $60,006.85 close 2 Dec 2026 (finance data, data/btc-20261202.json, fetched 2026-12-03T00:20:51Z); 1y -34.26% (from $91,277.88 on 2 Dec 2025). Intraday ~$59,646–$60,091 in press snapshots.
