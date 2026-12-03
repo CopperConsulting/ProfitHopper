@@ -1,0 +1,23 @@
+# Automation / infra — read 2026-12-02 (index)
+- Airdrop bans: https://www.airdropsfree.com/blog/avoid-getting-banned-airdrop-campaigns ; https://www.hotcoinex.com/en_US/learn/airdrop-farming-guide/
+  - No automation, no duplicate/synthetic identities, no VPN to evade geo, no bulk wallets/scripts, sybil signals: shared funding, identical timing/values, device fingerprint, circular transfers. Use automation only where expressly allowed.
+- Galxe winding down: https://flexe.io/blog/crypto-quest-platforms/ (checked 11 Nov 2026)
+  - Announced 9 Nov 2026 folding into Gravity, Quest/ID/Passport winding down. Last day join campaigns 5 Dec, rewards claim until 15 Dec, then read-only.
+- VPS: https://digitallab247.com/blog/cheapest-vps-hosting-2026/ (Nov 2026); https://toolfio.com/blog/best-vps-hosting-providers-2026 (27 Nov 2026)
+  - Contabo €4.50/mo 4c/6GB/100GB; Hetzner €3.79-5.49/mo 2c/4GB; DigitalOcean $4/mo 1c/512MB; Vultr $3.50/mo IPv6-only. Note: datacentre VPS IPs score 0 / filtered for Grass-type DePIN — see Blockvar bans note.
+- Oracle Always Free: https://dev.to/travenwest/what-you-can-self-host-on-oracle-cloud-free-tier-2026-3gfd ; https://bestusavps.com/reviews/oracle-cloud/
+  - Cut 15 Jun 2026 from 4 OCPU/24GB to 2 OCPU/12GB Arm + 2 AMD micro VMs, 200GB storage, 10TB outbound/mo. Idle <20% CPU/network/memory over 7 days may be reclaimed; capacity contested; home region only.
+- RPC: https://www.syntaqx.com/books/hosting-and-cloud/blockchain-nodes-and-validators ; https://simpleswap.io/blog/best-rpc-node-providers-in-2026-7-platforms-compared-for-production-apps
+  - Alchemy Free 30M CU/mo, PAYG $0.52-0.525/1M CU; QuickNode $49/mo entry, 10M credits 1-mo trial; GetBlock free 50k CU/day, $49/mo; Infura Core free, $50/mo Dev. Selling RPC needs customers, SLA, archive/trace — incumbents dominate; self-hosting an ETH full node needs 64GB/4TB (see Ethereum note).
+- Honeygain/Pawns: https://www.honeygain.com/blog/bandwidth-sharing-apps/ (checked 15 Oct 2026)
+  - ~$0.10-0.20/GB. Honeygain ~$0.10/GB, $20 min payout PayPal; Pawns $5 min, rate not published for users ($0.20/GB is SDK/dev rate); PacketStream $0.10/GB $5 min; EarnApp up to $10/IP/mo US. Realistic 1-device $5-15/mo Honeygain in secondary reviews — label estimate.
+- Nodle: https://docs.nodle.com/nodle-app ; https://www.finanstry.com/nodle-network-earnings-real-payout-rates-battery-drain-cashout-guide/
+  - Phone BLE node, rewards by time/Bluetooth/geographic coverage, daily pool shared. Finanstry estimate $0.15-4.50/mo typical, $0.10-0.50 rural. User review 31 Jul 2026: 13,950 NODL ~$3 in 3-4 years. US Hot Zones from 1 Oct 2026 (USA/Brazil/France/Poland/Romania/Bulgaria) per X post summarised on Facebook.
+- DAWN: https://blockvar.com/en/posts/what-is-dawn-network-validator-extension-rewards/ (updated 4 Oct 2026)
+  - USD.infra vault announced 15 Sep, live 22 Sep 2026, APY 4.64% current / 9.3% expected, ~$10.3m TVL as of 4 Oct, eligible non-US persons only, VPN prohibited, can lose principal. Extension no longer mentions points/token.
+- Gradient: https://boxmining.com/gradient-network-token-airdrop-guide/
+  - Sentry Beta ended 28 Aug 2025 12:00 UTC, no new Uptime/Tap rewards, no token/TGE announced as of 25 Oct 2026.
+- Bless: https://blockvar.com/en/posts/what-is-bless-network-nodes-bless-token/ ; https://solanacompass.com/projects/bless
+  - Incentivised testnet uptime points, 5M+ nodes claimed, BLESS TGE 23 Sep 2025, 10B supply, price ~$0.0157 Dec 2. No published points conversion. FinansTry $5-25/mo claim is unverified estimate — do not present as confirmed.
+- n8n: https://dev.to/relaybrook/crypto-price-alerts-with-n8n-and-coingecko-no-api-key-free-workflow-1hp8 ; https://coincodecap.com/best-n8n-workflows-for-the-crypto-market (11 Feb 2026)
+  - Free self-host / $5 droplet, CoinGecko public API no key, Telegram/Discord alerts, price/wallet watchers read-only. Airdrop notifier template exists. No wallet keys in workflows.

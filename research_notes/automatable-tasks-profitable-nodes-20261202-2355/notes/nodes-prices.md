@@ -1,0 +1,25 @@
+# Nodes / prices — read 2026-12-02 (index unless noted)
+- Nodepay NC: $0.00026244 on 2 Dec 2026, -61.6% 30d, mcap $167,369, ATH $0.329888, -99.9% — https://www.crypheat.com/c/nodecoin ; also $0.00029 https://solanacompass.com/tokens/B89Hd5Juz7JP2dxCZXFJWk4tMTcbw7feDhuWGb3kq5qE
+- BLESS: $0.0157184 on 2 Dec 2026, mcap $28.9M, -92.8% from ATH — https://www.crypheat.com/c/bless-2
+- GRASS: $0.37596 on 2 Dec 2026, -37.5% 30d — https://www.crypheat.com/c/grass
+- ROAM: ~$0.009, mcap ~$3.1M, ATH $0.41 -98%, verified 21 May 2026 — https://www.depinly.io/methodology/roam ; points: add WiFi 100 once + up to 12/day, check-in 10/day, referral 30. No published points->ROAM conversion; illustrative 0.0005-0.004 ROAM/point.
+- Helium: https://millionminer.com/news/helium-mining-2026-complete-operator-guide ; https://www.bogusapy.com/2026/11/how-to-earn-hnt-helium-hotspots-after.html
+  - Hotspot $420-799 new, <$10W, $1-3/mo elec, most $1-5/mo. HNT ~$0.51 Oct 2026, ~$0.36 Nov 1. HIP-149 passed 6 Jul 2026: rewards only for data transferred, PoC retired. IoT network burned ~$246/day Data Credits early 2026 across ~43k hotspots. Mobile payer ~$0.10/GB, deployers targeted 80%.
+- Dendra: https://dendranetwork.com/start/ verified live; https://dendranetwork.com/roadmap/
+  - Mainnet genesis 1 Dec 2026 12:00 UTC. Miner needs NVIDIA GPU, models text-8gb to text-48gb. Full node: no GPU, no stake, earns nothing. Validator only project's at launch, outside later by vote. Phone light roles planned, not live.
+- FLOP: https://ask.flop.finance/docs/miner-and-validator-economics ; https://www.bitrue.com/blog/flop-mining-guide ; https://fluxme.io/blog/how-to-mine-flop-gpu-requirements-testnet-airdrop
+  - Min 16GB VRAM, stake >=10,000 FLOP + capacity bond, public IP, NAT unsupported. H100 rent ~$1,800/mo, inference ~$1,000/mo in model. Testnet open 24 Nov 2026, mainnet targeted Q1 2027, public devnet no rewards/no airdrop. Validator host presets €180-409/mo (Nov 2026), 64GB RAM / 4TB NVMe planning estimate, seats up to 1,000 x 1.2M FLOP, no token/price yet.
+- GenLayer docs verified live: https://docs.genlayer.com/validators/system-requirements (updated 25 Nov 2026)
+  - 16GB RAM, 128GB swap, 8 cores/16 threads AMD64 only, 128GB+ SSD, 100Mbps (1Gbps rec), GPU not required, Linux/Docker/Python 3.10+. Min self-stake 42,000 GEN (test GEN, faucet 100/claim), 7-epoch unbonding. Mainnet seats via Pre-Mainnet Staking points, 1 point/GEN/day, need 30 days on Clarke testnet; no date for THE DAY/Clarke.
+- Ritual: https://hoge.gg/ritual-crypto-ai-infrastructure-explained/ ; https://www.airdropsea.app/guides/ritual-airdrop-guide
+  - Gated testnet, no token, no mainnet date as of Sep 2026. Genesis 1000 opened 24 Jun 2026, testnet 24 Apr 2026, Chain ID 1979. Tokenomics: 50M RITUAL (0.5% of 10B) airdrop, fully unlocked at launch, eligible Infernet operators/Frenrug/long-time community, sybil removed, no per-wallet amount/formula/date.
+- Solana validator: https://everstake.com/resources/blog/cost-to-run-validator-node-by-network ; https://solanacompass.com/staking/how-much-do-solana-validators-make
+  - Alpenglow activated 21 Oct 2026, VAT 0.8 SOL/epoch ~292 SOL/yr, hosting $800-1,200/mo, total ~$44-49k/yr after, ~$94-107k before. 12c/256GB/2.5TB NVMe. No min stake, but 5% fee needs ~40k SOL for ticket, >100k SOL for $60k costs; 100k SOL ~670 SOL/yr revenue.
+- Ethereum validator: https://everstake.com/resources/blog/cost-to-run-validator-node-by-network
+  - 32 ETH ~$79k Oct 2026 (~$57.5k at $1,798 on 16 Nov, ~$85.1k at $2,660 on 21 Sep — price-dependent), hosting $250-400/mo, 8c/64GB/4TB NVMe, reward ~2.45-2.58%/yr.
+- Pipe: https://docs.pipe.network/docs/nodes/mainnet.md
+  - Firestarter: 10,000 PIPE staked via LovePIPE per node, invite-only, no public waitlist, individual nodes receive no rewards/payouts.
+- Akash: https://akash.network/docs/providers/getting-started/hardware-requirements/ ; https://ownyourmind.ai/use/how-to-run-an-akash-provider/
+  - Min 8c/16GB/150GB SSD x86_64 only, rec 12c/48GB/500GB. Q1 2026 GPU utilisation 33.7% (84/334), lease revenue $253,250/quarter network-wide. Homenode beta 25 Feb 2026, RTX 3090/4090/5090/Pro 6000, 30% fee, assumes 80% utilisation.
+- Filecoin: https://www.depinly.io/methodology/filecoin
+  - Min viable ~100 TiB, pledge ~5.4 FIL/TiB, ~0.1 FIL/TiB/mo, hobby 1-10 TiB almost never profitable.

@@ -1,0 +1,13 @@
+# DeSci / data DAOs, referrals, closed methods — notes
+Read: 2026-12-02
+- Vana DataDAOs: contribute personal data exports (Reddit/X/Spotify/ChatGPT/LinkedIn etc) via Data Connect, earn DataDAO's own token + VANA, per-DAO rewards, thinly traded. After Vega upgrade Sep 22 2026, fees split 60% to stakers / 20% … — staking route requires capital, excluded. No published $/contribution rate found. Privacy risk: uploading personal exports. KYC: none stated for DataDAO contribution; exchange KYC to sell. Verdict: NEW category, unquantified, weak.
+  URL: https://cryptoincomehub.com/airdrops/vana-datadao-rewards-2026-data-contribution-activity-fake-claims/
+- VitaDAO / Molecule / LabDAO: researcher / token-holder gated, not $0 phone-user earn. Not qualifying.
+- Immunefi bug bounty: NOT in covered list (CodeHawks was). Free to join, KYC at payout, USDC/ETH, low $1,000 / medium $5,000 / high $5-10k / critical $10k-10M per program (e.g. Variational, Immunefi own program). Q1 2026: $7.87M across 1,104 reports (~$7.1k median per accepted report, per gigs.sh). Skill-gated, most reports rejected, $0 floor. KYC: YES at payout.
+  URLs: https://immunefi.com/bug-bounty/immunefi/information/ ; https://www.gigs.sh/p/immunefi
+- Referral/affiliate without purchase: NO genuine no-purchase programme found. All major exchange referrals require referee KYC + trade/stake: Coinbase $10 BTC after $100 trade, Gemini $15 after $100 trade, Crypto.com up to $75 after referee trading volume / CRO lockup, Kraken up to $100 BTC after $100 deposit+trade. Invezz Dec 2026: "almost none are free in the strict sense… deposit, buy or trade a minimum first." Publish0x Ambassador (5% of referrals' tips) and Sweatcoin referral (starter coins) are the only no-purchase sub-routes, both tiny. MoneroSwapper affiliate 0.3-1.5% per swap requires referee to swap (their capital). OnyxGift 1% requires purchase.
+  URL: https://invezz.com/cryptocurrency/crypto-bonuses/
+- World / Worldcoin WLD: new 12-month grant cycles STOPPED June 1 2026. Only pre-June 1 enrollees keep claiming. New US verifier gets World ID only, no WLD grant track. US launch Apr 30/May 1 2025, 18+, excl NY. KYC/ID: Orb iris +/or NFC passport — biometric ID, highest government-ID burden. DEAD for new earners as of Dec 2 2026.
+  URL: https://thefinancebase.com/worldcoins-u-s-rollout-explained-world-id-orb-scans-and-the-2026-wld-airdrop-change/
+- Monad: MON airdrop already happened, claim Oct 14-Nov 3 2025, testnet reset Dec 16 2025, no rewards announced, no second drop as of Oct 30 2026. MegaETH: TGE Apr 30 2026, Terminal Season 1 ended, rewards distributed, no Season 2 announced. Both = already-covered testnet airdrop category, now CLOSED.
+  URL: https://www.airdroptracker.io/ecosystem

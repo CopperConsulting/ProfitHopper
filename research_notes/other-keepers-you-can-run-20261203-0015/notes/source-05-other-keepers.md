@@ -1,0 +1,10 @@
+# Other keeper / solver / relayer jobs (index)
+- Flashbots: https://docs.flashbots.net/flashbots-mev-share/searchers/sending-bundles — bundle to relay.flashbots.net / mev-share rpc.flashbots.net, identity ECDSA key, no stake published, failed bundles pay no gas. MEV-Share only backruns.
+- Across: https://across.to/blog/what-happens-when-you-bridge and https://across.to/blog/across-jumper-exchange — permissionless relayer race, first fillV3Relay wins, front own capital, repaid via UMA bundle after ~1h liveness, ~2s fill, 52+ operators, no bond published, earnings = fill fee/spread (no published rate).
+- LayerZero: https://docs.layerzero.network/v2/concepts/permissionless-execution/executors — lzReceive/lzCompose permissionless once verified; anyone can run executor / call directly; default executor is LayerZero Labs; no published pay for manual calls unless OApp configured you / pays fee.
+- UniswapX: fillers permissionless, quoters permissioned/vetted by Uniswap Labs; RFQ exclusivity ~24s / 2 blocks, then Dutch auction open to all fillers. No bond/KYC published for filler. Spread 1-5 bps majors per secondary (Zelcore) — ESTIMATE.
+- CoW: solvers bonded + DAO allowlist. Full bond $500k stable + 1.5M COW; reduced $50k + 500k COW (CIP-94 vote opened 24 Nov 2026, closes 1 Dec 2026, per Nexorena; outcome not verified as of Dec 2). Not realistic for single individual.
+- 1inch Fusion: resolvers KYC/KYB + legally enforced agreements, Access NFT / stake (2024 Flashbots FRP-40: ~$450k 1INCH locked 2y — stale, do not use as 2026 rate). Permissioned.
+- Yearn: V2 harvest()/tend() only keeper set by governance/strategist (setKeeper). V3 / forks: some strategies permissionless harvest/report, but no published keeper pay found. Do not present Yearn harvest as open income.
+- Gelato shutdown: https://docs.keeperhub.com/guides/gelato-migration — Gelato Web3 Functions shut down Mar 31 2026; also https://flow.thymelabs.io/migrate/gelato-web3-functions
+- OpenZeppelin Defender: https://docs.keeperhub.com/guides/defender-migration — shut down Jul 1 2026, self-hosted Relayer+Monitor AGPL-3.0 replacements.

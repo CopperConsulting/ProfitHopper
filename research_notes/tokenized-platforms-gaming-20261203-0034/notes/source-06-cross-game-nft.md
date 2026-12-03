@@ -1,0 +1,10 @@
+Cross-game NFT — verified live 2 Dec 2026: BEX Web3 Developer Forum, 20 Mar 2026, 5 posts, https://forum.bex.co/forum/t/cross-game-nft-interoperability-the-future-of-gamefi-or-overhyped-dream/3243
+- gamefi_guru_grace (4+ yrs game economies): what actually works = simple cosmetics, identity badges, platform-agnostic assets; everything else vaporware/janky. Not working: game-specific stats, balance, Unity vs Unreal integration, maintenance. Players mostly don't want endgame gear imported (ruins progression); economy risks: value inflation, no supply control, farm-in-cheap-game exploit, revenue cannibalisation.
+- nft_nathan: building cross-chain bridge for cosmetic-only assets with standardised metadata (3D model, textures, display, provenance, royalties); explicitly NOT mechanics/balance/engine integration. Works in: walled gardens with shared standards, cosmetic-only open protocols (VRChat/Decentraland).
+- blockchain_brian: games store state off-chain, only ownership/high-value assets on-chain, sync periodically; true cross-game at blockchain layer probably 5-10 years away (opinion).
+- dapp_designer_dana user research (unverified sample): 30% cool but don't care, 40% confused, 20% actively don't want it, 10% excited (crypto-native). Social identity (avatar, friends, achievements) tested well.
+- startup_steve: only business models that work = platform fee, shared ecosystem/same parent, free marketing for small games.
+Index:
+- CryptoMagzine https://cryptomagzine.co.uk/nfts-in-gaming-technology-explained/ — ERC-1155 favoured for mixed fungible/non-fungible, ERC-721 for unique high-value; Illuvium linked games share assets because one studio; cross-game "most oversold promise".
+- YourNFTGames https://yournftgames.com/faq/what-is-the-future-of-nft-gaming/ — cross-game "largely unrealised", realistic = games within same ecosystem sharing assets.
+- Ready Player Me CONFLICT: AISOTOOLS/Tripo claim 7,000+/600+ apps in 2026; Toolradar/AnyGen say Netflix acquired Dec 2025, public service shut 31 Jan 2026, APIs dead, avatars not exportable. Do NOT rely on RPM for new project; flag conflict, need primary check.

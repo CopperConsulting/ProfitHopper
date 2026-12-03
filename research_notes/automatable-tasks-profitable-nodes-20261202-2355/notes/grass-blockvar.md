@@ -1,0 +1,13 @@
+# Grass / Blockvar comparison — read 2026-12-02 (index/open)
+- Grass official Stage 2, 10 Jul 2026: https://www.grass.io/learn/how-your-stage-2-rewards-allocation-works/
+  - Epochs 1-19, 14 Oct 2024-8 Jun 2026. USDC, no new GRASS. Network Point $0.0049 USDC, Uptime Point $0.00000007 USDC. 1M Network Points/day network-wide. Desktop 5x, Android 10x Network Points (2x/3x Uptime in real time). 150k users got ~90% traffic. Claim 22 Jul 2026 1pm EST to 22 Jan 2027, unclaimed retained. Turnkey fee $0.15/tx. US not in prohibited list in secondary summaries; terms list sanctioned states.
+  - Verified live via browser_open.
+- Talika 24 Sep 2026: https://www.talika.ai/signal/depin-data-networks-what-contributors-got-paid-2026
+  - $4,900/day network-wide at standard rate, $2,949,800 over 602 days. Grass DataCo revenue $32,114,488.52 Mar 14 2025-Jun 30 2026.
+- Cryptensive, updated 2 Dec 2026: https://www.cryptensive.com/projects/reviews/grass/
+  - ~$3m USDC for 6.29m users ~$0.48 each. GRASS ~$0.37 on 2 Dec 2026. Claims close 22 Jan 2027.
+- Blockvar comparison, updated 4 Oct 2026: https://blockvar.com/en/posts/idle-depin-projects-comparison/
+  - Grass Stage2 ended, next phase unannounced; Nodepay pivoted to Signal Engine; Bless active incentivised testnet points, no conversion; DAWN pivoted to USD.infra vault, non-US only; Gradient ended 28 Aug 2025; Pipe testnet farming closed, mainnet verified delivery.
+  - Verified live via browser_open.
+- Blockvar bans: https://blockvar.com/en/posts/why-depin-node-accounts-get-banned/
+  - Red lines: multi-accounting, VMs/device spoofing, datacentre IPs/proxies, referral abuse. One account, one human, one independent egress, official client, no VPN.
