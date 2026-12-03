@@ -9,7 +9,7 @@ Saved crypto-income research for Copper Consulting Agency — money right now AN
 - $0 AND capital-required — capital keepers / GMX-style roles are for later, but list them.
 - No-KYC, low-barrier preferred. Node / computer / blockchain-interaction preferred.
 - Full scope across every chain, organized by chain. If a chain has no opportunity, say so explicitly.
-- Chains named: Bitcoin, Litecoin, Dogecoin, Monero, Ethereum, Optimism, Arbitrum, Binance Chain, Gnosis, Avalanche, Solana, Polygon, Cosmos, Tron, Stellar, Cardano, Litecoin.
+- Chains named: Bitcoin, Litecoin, Dogecoin, Monero, Ethereum, Optimism, Arbitrum, Binance Chain, Gnosis, Avalanche, Solana, Polygon, Cosmos, Tron, Stellar, Cardano. Long-tail chains (Sui, Aptos, Near, Ton, ~15 more) flagged as not yet researched — see Gaps.
 
 Income types covered: keepers, mining, staking, lending, liquidity, airdrops, forks / holder drops, faucets, tasks, bounties, nodes, DePIN, running services, selling compute / bandwidth / storage, creator / content, referrals, and anything else that pays in crypto.
 
@@ -27,7 +27,7 @@ Income types covered: keepers, mining, staking, lending, liquidity, airdrops, fo
 
 ## What's in this repo
 
-### `profit-hopper.zip` (294 KB, 71 files — updated Dec 2, 2026, commit 433ca4d)
+### `profit-hopper.zip` (~300 KB, 71 files — updated Dec 2, 2026, latest commit on `main`)
 
 - `crypto-income-full-scope-saved.md` — the saved scope note above.
 - Six deep-research reports, each with `report.md` plus source notes, under `research_notes/`:
@@ -39,7 +39,9 @@ Income types covered: keepers, mining, staking, lending, liquidity, airdrops, fo
 5. **Crypto infrastructure income** — `crypto-infrastructure-income-20261203-0029/` — RPC, validators / restaking, The Graph, relayers / sequencers / keepers / MEV, RWA, and 18 gap-fill categories.
 6. **Tokenized platforms & gaming** — `tokenized-platforms-gaming-20261203-0034/` — launching a game token, P2E collapse, cross-game NFTs, ERC-6551, bonding curves, and SEC / KYC structuring (information only, not legal advice).
 
-## Pages built Dec 2, 2026
+## Pages planned (not yet in this repo)
+
+The following frontend pages were scoped but are NOT built in this repository — they are build targets, not delivered assets. None of the HTML/source for them is present in `main`.
 
 - Crypto Money Hub — trial only, perpetual income engine
 - Obscure Crypto Ways — 19 perpetual methods, one-offs, dead list, Keepers section
